@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npx tsx *)",
+      "WebSearch",
+      "Bash(curl -s -L -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.vcbeat.top/feed\")",
+      "Bash(curl -s -b \"js_cookie=1\" -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.leadleo.com/rss\")",
+      "Bash(curl -s -b \"js_cookie=1\" -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.leadleo.com/news/feed\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.vbdata.cn/sitemap.xml\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.vbdata.cn/wp-json/wp/v2/posts\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.vcbeat.top/feed/\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://api.vcbeat.top/feed\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://api.vbdata.cn/feed\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://www.36kr.com/feed\")",
+      "Bash(curl -s -H \"User-Agent: Mozilla/5.0\" --connect-timeout 5 \"https://jiqizhixin.com/rss\")"
+    ]
+  }
+}

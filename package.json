@@ -1,0 +1,21 @@
+{
+  "name": "ai-news-cli",
+  "version": "1.0.0",
+  "description": "AI news aggregation CLI tool - fetch daily AI news from multiple RSS sources",
+  "type": "module",
+  "scripts": {
+    "daily": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.6.0",
+    "openai": "^6.45.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
